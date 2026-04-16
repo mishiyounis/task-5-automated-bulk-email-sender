@@ -1,0 +1,46 @@
+[
+    {
+        "to": "baniiyounis33@gmail.com",
+        "subject": "testing",
+        "body": "how are you",
+        "sender": "baniiyounis33@gmail.com",
+        "password": "wshm ukwk yyhh noca",
+        "schedule_time": "2026-04-16 20:13",
+        "is_html": true,
+        "attachment": "C:/Users/Lenovo/Downloads/d68b054d8be57518f3d4c95253aa74db.jpg",
+        "status": "sent"
+    },
+    {
+        "to": "ali@gmail.com",
+        "subject": "Welcome to HK Academy!",
+        "body": "Dear Ali Khan,\n\nWelcome to Hasnain Karimain Educational Academy!\n\nWe are excited to have ABC Corp onboard with us.\n\nBest Regards,\nHK Academy Team",
+        "sender": "baniiyounis33@gmail.com",
+        "password": "wshm ukwk yyhh noca",
+        "schedule_time": "2026-04-16 20:13",
+        "is_html": true,
+        "attachment": "C:/Users/Lenovo/Downloads/d68b054d8be57518f3d4c95253aa74db.jpg",
+        "status": "sent"
+    },
+    {
+        "to": "sara@gmail.com",
+        "subject": "Welcome to HK Academy!",
+        "body": "Dear Sara Ahmed,\n\nWelcome to Hasnain Karimain Educational Academy!\n\nWe are excited to have XYZ Ltd onboard with us.\n\nBest Regards,\nHK Academy Team",
+        "sender": "baniiyounis33@gmail.com",
+        "password": "wshm ukwk yyhh noca",
+        "schedule_time": "2026-04-16 20:13",
+        "is_html": true,
+        "attachment": "C:/Users/Lenovo/Downloads/d68b054d8be57518f3d4c95253aa74db.jpg",
+        "status": "sent"
+    },
+    {
+        "to": "john@gmail.com",
+        "subject": "Welcome to HK Academy!",
+        "body": "Dear John Doe,\n\nWelcome to Hasnain Karimain Educational Academy!\n\nWe are excited to have DEF Solutions onboard with us.\n\nBest Regards,\nHK Academy Team",
+        "sender": "baniiyounis33@gmail.com",
+        "password": "wshm ukwk yyhh noca",
+        "schedule_time": "2026-04-16 20:13",
+        "is_html": true,
+        "attachment": "C:/Users/Lenovo/Downloads/d68b054d8be57518f3d4c95253aa74db.jpg",
+        "status": "sent"
+    }
+]

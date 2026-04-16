@@ -1,0 +1,10 @@
+Subject: Welcome to HK Academy!
+
+Dear {name},
+
+Welcome to Hasnain Karimain Educational Academy!
+
+We are excited to have {company} onboard with us.
+
+Best Regards,
+HK Academy Team
